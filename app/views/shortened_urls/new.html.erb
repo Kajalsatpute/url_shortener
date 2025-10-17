@@ -1,0 +1,8 @@
+<h2>Shorten a Url</h2>
+<%= form_with(model: @shortened_url) do |form| %>
+  <%= form.label :original_url %>
+  <%= form.text_field :original_url%>
+
+  <br>
+  <%= form.submit "Shorten" %>
+<% end %>
